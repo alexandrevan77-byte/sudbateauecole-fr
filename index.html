@@ -2720,7 +2720,8 @@
       }
 
       body.mobile-v2 .hero {
-        min-height: calc(100dvh - 114px);
+        min-height: 540px;
+        min-height: calc(100svh - 114px);
         align-items: stretch;
       }
 
@@ -4750,10 +4751,14 @@
 
       if (reduced || typeof gsap === "undefined" || typeof ScrollTrigger === "undefined") return;
       gsap.registerPlugin(ScrollTrigger);
+      ScrollTrigger.config({ ignoreMobileResize: true });
 
-      // Silky Lenis scroll synced to GSAP ticker
-      if (typeof Lenis !== "undefined") {
-        const lenis = new Lenis({ duration: 1.05, smoothWheel: true, touchMultiplier: 1.4 });
+      const isTouchDevice = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
+      const isDesktopMotion = !isTouchDevice && window.innerWidth > 980;
+
+      // Silky Lenis scroll on desktop only (native 60/120fps touch scroll on mobile — zero jank)
+      if (isDesktopMotion && typeof Lenis !== "undefined") {
+        const lenis = new Lenis({ duration: 1.05, smoothWheel: true });
         window.__lenis = lenis;
         lenis.on("scroll", ScrollTrigger.update);
         gsap.ticker.add((time) => lenis.raf(time * 1000));
@@ -4767,17 +4772,24 @@
         { clipPath: "inset(0 0% 0 0)", opacity: 1, y: 0, duration: 1.05, delay: 0.2, ease: "power2.out", clearProps: "clipPath,transform" }
       );
 
-      // Subtle non-pinned depth parallax on hero lagoon background
-      gsap.to(".hero-bg", {
-        yPercent: 10,
-        ease: "none",
-        scrollTrigger: {
-          trigger: ".hero",
-          start: "top top",
-          end: "bottom top",
-          scrub: true,
-        },
-      });
+      // Subtle depth parallax on desktop only (disabled on mobile to prevent hero image jump/gap on scroll)
+      if (isDesktopMotion) {
+        gsap.fromTo(
+          ".hero-bg",
+          { scale: 1.08, yPercent: -3 },
+          {
+            scale: 1.08,
+            yPercent: 3,
+            ease: "none",
+            scrollTrigger: {
+              trigger: ".hero",
+              start: "top top",
+              end: "bottom top",
+              scrub: true,
+            },
+          }
+        );
+      }
 
       // Clean early reveals for sections as you scroll
       gsap.from(".moana-media, .moana-specs-card", {
