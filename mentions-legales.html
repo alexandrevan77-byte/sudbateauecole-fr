@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mentions légales, Conditions &amp; Confidentialité — Sud Bateau École</title>
+  <meta name="description" content="Mentions légales, conditions tarifaires et de réservation, médiation de la consommation et politique de confidentialité de SUD BATEAU ECOLE (SASU, Bandrélé, Mayotte)." />
+  <link rel="icon" type="image/png" href="assets/logo-sud-bateau-ecole.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:opsz,wght@9..40,400..700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --abyss: #071726;
+      --navy: #0a2239;
+      --teal: #0b7a75;
+      --brass: #b88b32;
+      --linen: #f7f4ee;
+      --white: #ffffff;
+      --ink: #0f1f2e;
+      --muted: #506273;
+      --border: #dfe5ea;
+      --amber-bg: #fff8e6;
+      --amber-border: #e7c774;
+      --amber-ink: #7a5400;
+      --r: 8px;
+      --r-sm: 6px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--linen);
+      line-height: 1.65;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .topbar {
+      background: var(--abyss);
+      color: var(--white);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--white);
+      text-decoration: none;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-weight: 700;
+      font-size: 14.5px;
+      letter-spacing: 0.02em;
+    }
+
+    .brand img {
+      width: 30px;
+      height: 30px;
+      border-radius: 6px;
+      object-fit: contain;
+      background: var(--white);
+      padding: 2px;
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: var(--r-sm);
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: var(--white);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .back-btn:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .hero {
+      background: var(--navy);
+      color: var(--white);
+      padding: 40px 0 34px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #e4c57c;
+      margin-bottom: 8px;
+    }
+
+    .hero h1 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.15;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: rgba(255, 255, 255, 0.78);
+      max-width: 680px;
+      font-size: 14.5px;
+    }
+
+    .quick-nav {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .quick-nav a {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: var(--r-sm);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--white);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .quick-nav a:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    main {
+      padding: 32px 0 56px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--teal);
+      border-radius: var(--r);
+      padding: 24px 26px;
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 18px 0 6px;
+    }
+
+    .card p {
+      margin-bottom: 10px;
+      color: #243646;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 12px 0 6px;
+    }
+
+    .info-cell {
+      background: var(--linen);
+      border: 1px solid var(--border);
+      border-radius: var(--r-sm);
+      padding: 11px 14px;
+    }
+
+    .info-k {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    .info-v {
+      display: block;
+      font-weight: 600;
+      color: var(--ink);
+      font-size: 14px;
+    }
+
+    .info-v a {
+      color: var(--teal);
+      text-decoration: none;
+    }
+
+    .info-v a:hover {
+      text-decoration: underline;
+    }
+
+    .todo-pill {
+      display: inline-block;
+      background: var(--amber-bg);
+      border: 1px solid var(--amber-border);
+      color: var(--amber-ink);
+      border-radius: 4px;
+      padding: 2px 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    .bullet-list {
+      margin: 8px 0 12px 18px;
+      color: #243646;
+    }
+
+    .bullet-list li {
+      margin-bottom: 6px;
+    }
+
+    .notice {
+      background: var(--amber-bg);
+      border: 1px solid var(--amber-border);
+      border-radius: var(--r-sm);
+      padding: 12px 15px;
+      color: var(--amber-ink);
+      font-size: 13.5px;
+      margin-bottom: 20px;
+    }
+
+    .site-footer {
+      background: var(--abyss);
+      color: rgba(255, 255, 255, 0.72);
+      padding: 20px 0;
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 680px) {
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand" id="brand-back">
+        <img src="assets/logo-sud-bateau-ecole.png" alt="Logo Sud Bateau École" />
+        <span>SUD BATEAU ECOLE</span>
+      </a>
+      <a href="index.html" class="back-btn" id="btn-back">← Retour au site</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="hero-tag">Informations réglementaires · Mayotte</span>
+      <h1>Mentions légales, Conditions &amp; Confidentialité</h1>
+      <p>
+        Informations légales obligatoires, conditions tarifaires et de réservation des formations permis côtier, location du bateau Moana et séances de perfectionnement.
+      </p>
+      <nav class="quick-nav" aria-label="Accès rapide aux sections">
+        <a href="#mentions-legales">1. Mentions légales</a>
+        <a href="#conditions">2. Tarifs &amp; Conditions</a>
+        <a href="#mediation">3. Médiation &amp; Bloctel</a>
+        <a href="#confidentialite">4. Confidentialité (RGPD)</a>
+      </nav>
+    </div>
+  </section>
+
+  <main>
+    <div class="container">
+
+      <!-- 1. MENTIONS LÉGALES -->
+      <section id="mentions-legales" class="card">
+        <h2>1. Mentions légales (LCEN)</h2>
+        <div class="info-grid tabular">
+          <div class="info-cell">
+            <span class="info-k">Éditeur du site</span>
+            <span class="info-v">SUD BATEAU ECOLE — SASU</span>
+          </div>
+          <div class="info-cell">
+            <span class="info-k">Capital social</span>
+            <span class="info-v">50,00 €</span>
+          </div>
+          <div class="info-cell">
+            <span class="info-k">Immatriculation RCS</span>
+            <span class="info-v">993 641 323 R.C.S. Mamoudzou</span>
+          </div>
+          <div class="info-cell">
+            <span class="info-k">Directeur de la publication</span>
+            <span class="info-v">Ben Razaka CLEMENT (Président)</span>
+          </div>
+          <div class="info-cell">
+            <span class="info-k">Siège social &amp; établissement</span>
+            <span class="info-v">10 bis rue de Front de Mer, Bambo-Est, 97660 Bandrélé, Mayotte</span>
+          </div>
+          <div class="info-cell">
+            <span class="info-k">Contact</span>
+            <span class="info-v">
+              <a href="tel:+262692082496">06 92 08 24 96</a> ·
+              <a href="mailto:contact.sudbateauecole@gmail.com">contact.sudbateauecole@gmail.com</a>
+            </span>
+          </div>
+          <div class="info-cell">
+            <span class="info-k">TVA</span>
+            <span class="info-v">TVA non applicable à Mayotte (art. 294 du CGI)</span>
+          </div>
+          <div class="info-cell">
+            <span class="info-k">Agrément établissement (Affaires Maritimes Mayotte — SML 976)</span>
+            <span class="info-v">Décision n° 097159 / 2026 du 06/01/2026 (valable 5 ans — mer et eaux intérieures)</span>
+          </div>
+          <div class="info-cell">
+            <span class="info-k">Autorisation d’enseigner (formateur)</span>
+            <span class="info-v">Formations dispensées par un formateur titulaire d’une autorisation d’enseigner en cours de validité délivrée par les Affaires Maritimes (formateur agréé depuis 2023 · option côtière &amp; eaux intérieures)</span>
+          </div>
+          <div class="info-cell">
+            <span class="info-k">Conception &amp; réalisation du site</span>
+            <span class="info-v">
+              Eracle Média — Alexandre Vandenabeele (EI) · SIRET 852 414 283 00014 · 20240 Ventiseri ·
+              <a href="mailto:eraclemedia@gmail.com?subject=Projet%20site%20web%20(vu%20sur%20Sud%20Bateau%20%C3%89cole)">eraclemedia@gmail.com</a>
+            </span>
+          </div>
+          <div class="info-cell">
+            <span class="info-k">Hébergement &amp; nom de domaine</span>
+            <span class="info-v">GitHub, Inc. (GitHub Pages) — 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis · Nom de domaine : OVHcloud (2 rue Kellermann, 59100 Roubaix, France)</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. CONDITIONS TARIFAIRES & RÉSERVATION -->
+      <section id="conditions" class="card tabular">
+        <h2>2. Conditions tarifaires &amp; de réservation</h2>
+        <p>
+          Le présent site est un site vitrine d’information sans paiement en ligne. Les demandes d’inscription et de réservation s’effectuent par téléphone ou WhatsApp et sont confirmées directement avec SUD BATEAU ECOLE. <strong>Moyens de paiement acceptés (formations, locations et caution) :</strong> carte bancaire (CB), virement bancaire ou espèces.
+        </p>
+
+        <h3>Permis mer — Option côtière</h3>
+        <ul class="bullet-list">
+          <li><strong>Tarif formation :</strong> 380 € (règlement en 1 fois ou en 2 fois sans frais avec 1er versement minimum de 250 € et solde de 130 €), comprenant les frais de dossier, le support pédagogique, le cours théorique (5 h min.) et l’examen pratique en mer (2 h min.).</li>
+          <li><strong>Frais administratifs et d’examen non inclus :</strong> <strong>78 €</strong> (droit de délivrance du permis — timbre fiscal d’État) et <strong>30 €</strong> (redevance d’inscription à l’examen théorique du code en centre agréé).</li>
+          <li><strong>Condition d’accès :</strong> accessible dès 16 ans (certificat médical réglementaire requis selon les règles en vigueur).</li>
+        </ul>
+
+        <h3>Location du bateau Moana (immatriculation DI BI7348 · Mercury 115 cv)</h3>
+        <ul class="bullet-list">
+          <li><strong>Tarifs :</strong> <strong>150 €</strong> la demi-journée · <strong>300 €</strong> la journée complète, <strong>hors carburant</strong>.</li>
+          <li><strong>Carburant (plein à plein) :</strong> le bateau est livré avec le plein d’essence et doit être restitué avec le plein ; le carburant consommé reste à la charge du locataire.</li>
+          <li><strong>Capacité maximale :</strong> <strong>6 personnes maximum</strong> à bord.</li>
+          <li><strong>Permis obligatoire :</strong> le locataire (ou chef de bord désigné) doit être titulaire du <strong>permis mer option côtière</strong> (original présenté au départ).</li>
+          <li><strong>Caution :</strong> dépôt de garantie de <strong>1 200 €</strong> déposé avant l’embarquement par CB, virement ou espèces (non encaissé en l’absence de dommage et restitué au retour après vérification du bateau).</li>
+          <li><strong>Zones de mise à disposition :</strong> Mamoudzou, Petite-Terre ou Sud-Est jusqu’à Bambo-Est.</li>
+          <li><strong>Annulation &amp; météo :</strong> en cas d’annulation par le client, merci de prévenir impérativement <strong>72 heures à l’avance</strong>. SUD BATEAU ECOLE se réserve le droit d’annuler ou de reporter la location en cas de <strong>mauvaise météo</strong> ou de conditions maritimes défavorables à la sécurité.</li>
+        </ul>
+
+        <h3>Perfectionnement en mer</h3>
+        <ul class="bullet-list">
+          <li><strong>Tarif :</strong> <strong>20 € de l’heure</strong> avec moniteur à bord (manœuvres, accostage, mouillage, lecture du lagon).</li>
+        </ul>
+      </section>
+
+      <!-- 3. MÉDIATION & BLOCTEL -->
+      <section id="mediation" class="card">
+        <h2>3. Médiation de la consommation &amp; Démarchage téléphonique</h2>
+        <p>
+          Conformément aux articles L.612-1 et suivants du Code de la consommation, tout client consommateur a le droit de recourir gratuitement à un médiateur de la consommation en vue de la résolution amiable d’un litige qui l’opposerait à SUD BATEAU ECOLE, après démarche écrite préalable auprès de l’entreprise.
+        </p>
+        <p>
+          Les coordonnées du médiateur de la consommation compétent sont communiquées sur simple demande adressée par e-mail à <a href="mailto:contact.sudbateauecole@gmail.com">contact.sudbateauecole@gmail.com</a> ou par courrier au siège social.
+        </p>
+        <p>
+          <strong>Opposition au démarchage téléphonique (art. L.223-2 du Code de la consommation) :</strong> si vous ne souhaitez pas faire l’objet de prospection commerciale par voie téléphonique, vous pouvez vous inscrire gratuitement sur la liste d’opposition <strong>Bloctel</strong> à l’adresse <a href="https://www.bloctel.gouv.fr" target="_blank" rel="noopener">www.bloctel.gouv.fr</a>.
+        </p>
+      </section>
+
+      <!-- 4. POLITIQUE DE CONFIDENTIALITÉ (RGPD) -->
+      <section id="confidentialite" class="card">
+        <h2>4. Politique de confidentialité (RGPD) &amp; Propriété intellectuelle</h2>
+        <p>
+          <strong>Responsable du traitement :</strong> SUD BATEAU ECOLE (SASU), représentée par Ben Razaka CLEMENT, 10 bis rue de Front de Mer, Bambo-Est, 97660 Bandrélé, Mayotte.
+        </p>
+        <p>
+          <strong>Données collectées &amp; cookies :</strong> ce site ne crée aucun compte utilisateur, ne réalise aucun paiement en ligne et n’utilise aucun cookie publicitaire ou traceur de suivi. Les seules données personnelles traitées sont celles que vous choisissez de nous communiquer directement par téléphone, e-mail ou WhatsApp (prénom/nom, numéro de téléphone, dates souhaitées et renseignements utiles à votre dossier permis ou contrat de location).
+        </p>
+        <p>
+          <strong>Finalité &amp; conservation :</strong> vos coordonnées servent exclusivement à répondre à vos demandes, organiser vos formations ou locations et respecter nos obligations légales (dossier administratif permis mer, facturation). Elles ne sont jamais vendues ni cédées à des tiers commerciaux.
+        </p>
+        <p>
+          <strong>Vos droits :</strong> conformément au RGPD et à la loi Informatique et Libertés, vous disposez d’un droit d’accès, de rectification, d’effacement, de limitation et d’opposition en écrivant à <a href="mailto:contact.sudbateauecole@gmail.com">contact.sudbateauecole@gmail.com</a> ou par courrier au siège social. En cas de difficulté, vous pouvez saisir la <strong>CNIL</strong> (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>).
+        </p>
+        <p>
+          <strong>Propriété intellectuelle :</strong> l’ensemble des textes, éléments graphiques et le logo SUD BATEAU ECOLE sont protégés par le droit d’auteur. Toute reproduction sans autorisation préalable est interdite.
+        </p>
+        <p>
+          <strong>Visuels &amp; crédits photographiques :</strong> les photographies du bateau Moana, du formateur et des séances en mer sont la propriété de SUD BATEAU ECOLE. La vue d’en-tête sur l’îlot Bambo intègre un arrière-plan photographique de Mayotte par Frédéric Ducarme (Wikimedia Commons, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 4.0</a>). Certaines vues d’ambiance du lagon et de sa faune sont des illustrations inspirées des sites emblématiques de Mayotte (Îlot Bambo, Passe en S, Îlot de Sable Blanc, Îlots Choizil).
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner tabular">
+      <span>SUD BATEAU ECOLE — SASU · 993 641 323 R.C.S. Mamoudzou</span>
+      <span>10 bis rue de Front de Mer, Bambo-Est, 97660 Bandrélé, Mayotte · Site réalisé par Eracle Média</span>
+    </div>
+  </footer>
+
+  <script>
+    function goBack(e) {
+      if (window.history.length > 1) {
+        e.preventDefault();
+        window.history.back();
+      }
+    }
+    document.getElementById("btn-back").addEventListener("click", goBack);
+    document.getElementById("brand-back").addEventListener("click", goBack);
+  </script>
+
+</body>
+</html>
